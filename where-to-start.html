@@ -850,7 +850,7 @@ var LEVELS = {
     head.appendChild(el('p', 'hint', (S.name ? 'For ' + S.name + '. ' : '') + (S.date || today()) + '.'));
     if (anyDone) {
       head.appendChild(el('p', '', 'This is a starting point. You can change the level for any subject at any time during the year.'));
-      head.appendChild(el('p', '', 'These are suggestions, not grades and not a diagnosis. You know your child far better than any check can.'));
+      head.appendChild(el('p', '', 'These are suggestions, not grades and not a diagnosis.'));
       if (RN && RN.afterAnyResult) { RN.afterAnyResult.forEach(function (t) { head.appendChild(el('p', '', t)); }); }
       var differ = done.some(function (r) { return r.tier !== done[0].tier; });
       if (done.length > 1 && differ) {
